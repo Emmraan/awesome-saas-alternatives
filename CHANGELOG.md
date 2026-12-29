@@ -1,3 +1,10 @@
+# [1.6.0](https://github.com/Emmraan/awesome-saas-alternatives/compare/v1.5.0...v1.6.0) (2026-12-29)
+
+
+### Features
+
+* add SiteWatcher to uptime alternatives ([#20](https://github.com/Emmraan/awesome-saas-alternatives/issues/20)) ([42e64b1](https://github.com/Emmraan/awesome-saas-alternatives/commit/42e64b1bbe307bece2f9b8f71b0dffeeab6f8618))
+
 # [1.5.0](https://github.com/Emmraan/awesome-saas-alternatives/compare/v1.4.0...v1.5.0) (2026-10-13)
 
 
